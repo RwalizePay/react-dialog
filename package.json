@@ -1,7 +1,7 @@
 {
   "name": "@rwalize/react-dialog",
   "type": "module",
-  "version": "15.0.0",
+  "version": "14.0.0",
   "description": "A basic dialog component for react.",
   "files": [
     "dist"
